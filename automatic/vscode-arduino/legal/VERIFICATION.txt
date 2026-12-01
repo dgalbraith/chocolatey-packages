@@ -10,7 +10,7 @@ and can be verified by:
 
   https://marketplace.visualstudio.com/items?itemName=vscode-arduino.vscode-arduino-community
 
-and download the extension vscode-arduino.vscode-arduino-community-0.8.19.vsix using the Download Extension link
+and download the extension vscode-arduino.vscode-arduino-community-0.8.21.vsix using the Download Extension link
 in the Resources section of the sidebar.
 
 Alternatively the package can be downloaded directly from
@@ -18,11 +18,11 @@ Alternatively the package can be downloaded directly from
   https://marketplace.visualstudio.com/_apis/public/gallery/publishers/vscode-arduino/vsextensions/vscode-arduino-community/0.7.1/vspackage
 
 2. The extension can be validated by comparing checksums
-  - Use powershell function 'Get-Filehash' - Get-Filehash vscode-arduino.vscode-arduino-community-0.8.19.vsix
-  - Use chocolatey utility 'checksum.exe' - checksum -t sha256 -f vscode-arduino.vscode-arduino-community-0.8.19.vsix
+  - Use powershell function 'Get-Filehash' - Get-Filehash vscode-arduino.vscode-arduino-community-0.8.21.vsix
+  - Use chocolatey utility 'checksum.exe' - checksum -t sha256 -f vscode-arduino.vscode-arduino-community-0.8.21.vsix
 
-  File:     vscode-arduino.vscode-arduino-community-0.8.19.vsix
+  File:     vscode-arduino.vscode-arduino-community-0.8.21.vsix
   Type:     sha256
-  Checksum: 5D6535ACFBB4C26A47F0D839A9E5A2F46424F48F19B244032E53ADBF4C285089
+  Checksum: 7FC284BFEDBE4230C7713C82029B2FFC997B2457FCC739DC7CD2283EE0C62766
 
   File LICENSE.txt is obtained from https://marketplace.visualstudio.com/items/vscode-arduino.vscode-arduino-community/license
