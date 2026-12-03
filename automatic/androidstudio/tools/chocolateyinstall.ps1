@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 
-$url        = 'https://edgedl.me.gvt1.com/android/studio/install/2026.2.2.9/android-studio-rabbit2-patch1-windows.exe'
-$checksum   = '00e98c1c23e1d27a8079951291d1ae310bbc8c7ef1030ab9db1f45a1bb96543b'
+$url        = 'https://edgedl.me.gvt1.com/android/studio/install/2026.2.2.11/android-studio-rabbit2-patch3-windows.exe'
+$checksum   = '0e790c951d19e34e1cf4dbbeb7441c18e445bf594be08c9176b150229134c7fd'
 $silentArgs = '/S'
 
 # the installer includes both 32 and 64-bit executables so set the correct executable

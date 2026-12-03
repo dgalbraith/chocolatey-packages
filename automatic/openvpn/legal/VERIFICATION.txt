@@ -11,37 +11,37 @@ be verified by:
   https://openvpn.net/community-downloads
 
 and download the installers
-  OpenVPN-2.7.9-I002-x86.msi
-  OpenVPN-2.7.9-I002-amd64.msi
-  OpenVPN-2.7.9-I002-arm64.msi
+  OpenVPN-2.7.10-I001-x86.msi
+  OpenVPN-2.7.10-I001-amd64.msi
+  OpenVPN-2.7.10-I001-arm64.msi
 using the relevant links on the page.
 
 Alternatively the installers can be downloaded directly from
 
-  https://swupdate.openvpn.org/community/releases/OpenVPN-2.7.9-I002-x86.msi
-  https://swupdate.openvpn.org/community/releases/OpenVPN-2.7.9-I002-amd64.msi
-  https://swupdate.openvpn.org/community/releases/OpenVPN-2.7.9-I002-arm64.msi
+  https://swupdate.openvpn.org/community/releases/OpenVPN-2.7.10-I001-x86.msi
+  https://swupdate.openvpn.org/community/releases/OpenVPN-2.7.10-I001-amd64.msi
+  https://swupdate.openvpn.org/community/releases/OpenVPN-2.7.10-I001-arm64.msi
 
 2. The installers can be validated by comparing checksums
-  - Use powershell function 'Get-Filehash' - Get-Filehash -algorithm sha512 OpenVPN-2.7.9-I002-x86.msi
-  - Use chocolatey utility 'checksum.exe'  - checksum -t sha512 -f OpenVPN-2.7.9-I002-x86.msi
+  - Use powershell function 'Get-Filehash' - Get-Filehash -algorithm sha512 OpenVPN-2.7.10-I001-x86.msi
+  - Use chocolatey utility 'checksum.exe'  - checksum -t sha512 -f OpenVPN-2.7.10-I001-x86.msi
 
-  File32:     OpenVPN-2.7.9-I002-x86.msi
+  File32:     OpenVPN-2.7.10-I001-x86.msi
   Type32:     sha512
-  Checksum32: AD79D13BB65B97346B6320D692BF578BE322A1B4453793E285DC3ADADDB65D05A2CFDEEB5B1CF6C26776AEE563D13559727BDBC11D0898A97E960537718CAA3C
+  Checksum32: 6252315E9C4AD5565F6F9D7B37CFCB1139154D487976EC7F1B99457301749E7B9200937DDE51891B13E376B3C6C2FA7FA136F019E6B243B89FD0B24D84C63322
 
-  - Use powershell function 'Get-Filehash' - Get-Filehash -algorithm sha512 OpenVPN-2.7.9-I002-amd64.msi
-  - Use chocolatey utility 'checksum.exe'  - checksum -t sha512 -f OpenVPN-2.7.9-I002-amd64.msi
+  - Use powershell function 'Get-Filehash' - Get-Filehash -algorithm sha512 OpenVPN-2.7.10-I001-amd64.msi
+  - Use chocolatey utility 'checksum.exe'  - checksum -t sha512 -f OpenVPN-2.7.10-I001-amd64.msi
 
-  File64:     OpenVPN-2.7.9-I002-amd64.msi
+  File64:     OpenVPN-2.7.10-I001-amd64.msi
   Type64:     sha512
-  Checksum64: B4B83D427A02D2E6DBB6ED1FC40C5454914587BE1EDF51D17C19383142D32EEBC12DA502F96C27AC3ED701ED81E5E7769A8ECB37732D129CE9E308EFA3CA639B
+  Checksum64: 5467981F6B5937FC7EADF97F581AE38C308BC6A46C45FB34830041708AFB79CB6A111C89FFC4DFC67297D82B8203D085498F4F0378D9628DBFC79BD8462BA36C
 
-  - Use powershell function 'Get-Filehash' - Get-Filehash -algorithm sha512 OpenVPN-2.7.9-I002-arm64.msi
-  - Use chocolatey utility 'checksum.exe'  - checksum -t sha512 -f OpenVPN-2.7.9-I002-arm64.msi
+  - Use powershell function 'Get-Filehash' - Get-Filehash -algorithm sha512 OpenVPN-2.7.10-I001-arm64.msi
+  - Use chocolatey utility 'checksum.exe'  - checksum -t sha512 -f OpenVPN-2.7.10-I001-arm64.msi
 
-  FileArm64:     OpenVPN-2.7.9-I002-arm64.msi
+  FileArm64:     OpenVPN-2.7.10-I001-arm64.msi
   TypeArm64:     sha512
-  ChecksumArm64: 9152C9314CF8CAC7A2652846AB108CFB4DBDF2DE8F14C94D7D58885B4384133220F82D703AEC703063DE1A6BB3DE0A117D6752B26EB14E9179430AB700948BD2
+  ChecksumArm64: E2CE789803264AE8AEC1E235557B0371985DFE505F74AAAEEC91467BAC148C22210A030E1033B0EC2F39560D1B8DADA3CA4A63C15A6E248FA2CDFB3A1EDC3459
 
 Contents of file LICENSE.txt is obtained from https://openvpn.net/license

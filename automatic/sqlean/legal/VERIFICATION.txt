@@ -8,13 +8,13 @@ be verified by:
 
 1. Go to the binary distribution page
 
-  https://github.com/nalgeon/sqlean/releases/tag/0.29.0
+  https://github.com/nalgeon/sqlean/releases/tag/0.29.1
 
 and download the archive sqlean-win-x64.zip using the link on the page.
 
 Alternatively the archive can be downloaded directly from
 
-  https://github.com/nalgeon/sqlean/releases/download/0.29.0/sqlean-win-x64.zip
+  https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-win-x64.zip
 
 2. The archive can be validated by comparing checksums
   - Use powershell function 'Get-Filehash' - Get-Filehash -Algorithm sha256 sqlean-win-x64.zip
@@ -22,6 +22,6 @@ Alternatively the archive can be downloaded directly from
 
   File:     sqlean-win-x64.zip
   Type:     sha256
-  Checksum:2AF2A15B5283978497291BB81D6E11A7E0AB52EEB224CE7B175F0947506A5FAF
+  Checksum:736A36219F3BA721935DCC4D7FAAB3C22B73847FE9F4E245EE22723BD65A98A0
 
 Contents of file LICENSE.txt is obtained from https://github.com/nalgeon/sqlean/blob/main/LICENSE.

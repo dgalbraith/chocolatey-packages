@@ -2,9 +2,9 @@
 
 $toolsDir = Split-Path -parent $MyInvocation.MyCommand.Definition
 
-$file32 = Join-Path $toolsDir 'OpenVPN-2.7.9-I002-x86.msi'
-$file64 = Join-Path $toolsDir 'OpenVPN-2.7.9-I002-amd64.msi'
-$fileArm64 = Join-Path $toolsDir 'OpenVPN-2.7.9-I002-arm64.msi'
+$file32 = Join-Path $toolsDir 'OpenVPN-2.7.10-I001-x86.msi'
+$file64 = Join-Path $toolsDir 'OpenVPN-2.7.10-I001-amd64.msi'
+$fileArm64 = Join-Path $toolsDir 'OpenVPN-2.7.10-I001-arm64.msi'
 
 # the amd64 drivers cannot be loaded on ARM64 Windows, so use the ARM64 installer there.  The native architecture is
 # read from the machine environment because an emulated process reports its own architecture in PROCESSOR_ARCHITECTURE
