@@ -2,7 +2,7 @@
 
 $packageArgs = @{
   PackageName    = $env:ChocolateyPackageName
-  PackageSearch  = 'jruby 10.1.3.0'
+  PackageSearch  = 'jruby 10.1.3.1'
   SilentArgs     = '-q'
   ValidExitCodes = @(0)
 }
