@@ -10,12 +10,12 @@ be verified by:
 
   https://sqlite.org/download.html
   
-and download the archive sqlite-tools-win-x64-3540100.zip using the link in
+and download the archive sqlite-tools-win-x64-3550000.zip using the link in
 the Precompiled Binaries for Windows section.
 
 Alternatively the archives can be downloaded directly from
 
-  https://sqlite.org/2021/sqlite-tools-win-x64-3540100.zip
+  https://sqlite.org/2021/sqlite-tools-win-x64-3550000.zip
 
 2. Extract the file sqlite3.exe from the archive
 
@@ -25,6 +25,6 @@ Alternatively the archives can be downloaded directly from
 
   File:         sqlite3.exe
   ChecksumType: sha256
-  Checksum:     3627C4CE2632949EE6D795C92E0A33F68FB30235F0A55A7719F0636414D8E1D3
+  Checksum:     12FCFACBA589EC810D824688074C7B5065E0F117378FC5A50A3816A9DC158B18
  
   Contents of file LICENSE.txt is obtained from http://www.sqlite.org/copyright.html
