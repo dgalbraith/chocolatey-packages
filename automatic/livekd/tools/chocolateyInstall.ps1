@@ -9,7 +9,7 @@ $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   url           = 'https://download.sysinternals.com/files/LiveKD.zip'
-  checksum      = 'd6417cf787158479fb7ad662ce48faae0ff462df325f0b988003d7963e49066c'
+  checksum      = '28912a5652d9757aa0c3099dd5565cd218feab208b5f4faede661e720d32c555'
   checksumType  = 'sha256'
 }
 

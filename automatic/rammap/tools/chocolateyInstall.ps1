@@ -9,7 +9,7 @@ $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   url           = 'https://download.sysinternals.com/files/RAMMap.zip'
-  checksum      = '6536a8107a3fb391e4443f2742366067341a7da50de89f99ca0b2390120dd0cc'
+  checksum      = 'ff0f3dbb5132fcbe55290e9114b4712d5796a2baf05fb77005d72a5a6f7240f2'
   checksumType  = 'sha256'
 }
 

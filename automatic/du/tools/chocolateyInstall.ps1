@@ -9,7 +9,7 @@ $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   url           = 'https://download.sysinternals.com/files/DU.zip'
-  checksum      = '171bff3982fb225044aa375332e329cd4a2cfbc8564950208a496c252cf5c7c8'
+  checksum      = '5c4f6578075554ede19f9f72bac03ec09885bd4686640f1fcf70870f045e63e9'
   checksumType  = 'sha256'
 }
 

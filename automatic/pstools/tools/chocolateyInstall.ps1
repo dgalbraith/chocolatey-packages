@@ -22,7 +22,7 @@ $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   url           = 'https://download.sysinternals.com/files/PSTools.zip'
-  checksum      = '740ac6fb1131e51e3698615388143e2a43ff45d65b8169be20ea8a40aaa6efb3'
+  checksum      = 'deec880b471a9c8c70443bf6a180051fbcc48a546176841cffd9486bf10471de'
   checksumType  = 'sha256'
 }
 
