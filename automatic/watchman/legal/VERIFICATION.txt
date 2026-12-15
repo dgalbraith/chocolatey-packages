@@ -10,19 +10,19 @@ be verified by:
 
   https://github.com/facebook/watchman/releases
 
-and download the archive watchman-v2026.12.07.00-windows.zip using the links in the relevant
+and download the archive watchman-v2026.12.14.00-windows.zip using the links in the relevant
 asset section of the page.
 
 Alternatively the build can be downloaded directly from
 
-  https://github.com/facebook/watchman/releases/download/v2026.12.07.00/watchman-v2026.12.07.00-windows.zip
+  https://github.com/facebook/watchman/releases/download/v2026.12.14.00/watchman-v2026.12.14.00-windows.zip
 
 2. The archive can be validated by comparing checksums
-  - Use powershell function 'Get-Filehash' - Get-Filehash -Algorithm sha256 watchman-v2026.12.07.00-windows.zip
-  - Use chocolatey utility 'checksum.exe'  - checksum -t sha256 -f watchman-v2026.12.07.00-windows.zip
+  - Use powershell function 'Get-Filehash' - Get-Filehash -Algorithm sha256 watchman-v2026.12.14.00-windows.zip
+  - Use chocolatey utility 'checksum.exe'  - checksum -t sha256 -f watchman-v2026.12.14.00-windows.zip
 
-  File:     watchman-v2026.12.07.00-windows.zip
+  File:     watchman-v2026.12.14.00-windows.zip
   Type:     sha256
-  Checksum: DA211C0897F07D8343914BAC295AA784DF1A9A2BBA1D6BE76C28AC9EB82C72FE
+  Checksum: 74751B8B4D8657E3C6A327A7066ACE827B238AC01666814D1F5B1F49CF7B0573
 
 Contents of file LICENSE.txt is obtained from https://github.com/facebook/watchman/blob/master/LICENSE

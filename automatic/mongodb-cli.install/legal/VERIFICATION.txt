@@ -8,21 +8,21 @@ be verified by:
 
 1. Go to the binary distribution page
 
-  https://github.com/mongodb/mongodb-cli/releases/tag/mongocli/v2.0.12
+  https://github.com/mongodb/mongodb-cli/releases/tag/mongocli/v2.0.13
 
-and download the archive mongocli_2.0.12_windows_x86_64.msi using the links in the relevant
+and download the archive mongocli_2.0.13_windows_x86_64.msi using the links in the relevant
 asset section of the page.
 
 Alternatively the build can be downloaded directly from
 
-  https://github.com/mongodb/mongodb-cli/releases/download/mongocli/v2.0.12/mongocli_2.0.12_windows_x86_64.msi
+  https://github.com/mongodb/mongodb-cli/releases/download/mongocli/v2.0.13/mongocli_2.0.13_windows_x86_64.msi
 
 2. The archive can be validated by comparing checksums
-  - Use powershell function 'Get-Filehash' - Get-Filehash -Algorithm sha256 mongocli_2.0.12_windows_x86_64.msi
-  - Use chocolatey utility 'checksum.exe'  - checksum -t sha256 -f mongocli_2.0.12_windows_x86_64.msi
+  - Use powershell function 'Get-Filehash' - Get-Filehash -Algorithm sha256 mongocli_2.0.13_windows_x86_64.msi
+  - Use chocolatey utility 'checksum.exe'  - checksum -t sha256 -f mongocli_2.0.13_windows_x86_64.msi
 
-  File:     mongocli_2.0.12_windows_x86_64.msi
+  File:     mongocli_2.0.13_windows_x86_64.msi
   Type:     sha256
-  Checksum: 725120D2C0BA9118E480E2536606ADD1DA4C044436685598B65D1E404A97DB34
+  Checksum: 02DE1E8D013B16E92C342745F6A9D9B0A96F2BFBD8D7D3978E3745C48594161E
 
 Contents of file LICENSE.txt is obtained from https://github.com/mongodb/mongocli/blob/master/LICENSE
