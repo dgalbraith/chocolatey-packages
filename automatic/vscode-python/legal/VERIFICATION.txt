@@ -10,18 +10,18 @@ and can be verified by:
 
   https://marketplace.visualstudio.com/items?itemName=ms-python.python
 
-and download the package ms-python.python-2026.15.2026121401.vsix using the Download Extension link
+and download the package ms-python.python-2026.15.2026121501.vsix using the Download Extension link
 in the Resources section of the sidebar.
 
 Alternatively the package can be downloaded directly from
 
-  https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-python/vsextensions/python/2026.15.2026121401/vspackage
+  https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-python/vsextensions/python/2026.15.2026121501/vspackage
 
 2. The package can be validated by comparing checksums
-  - Use powershell function 'Get-Filehash' - Get-Filehash ms-python.python-2026.15.2026121401.vsix
-  - Use chocolatey utility 'checksum.exe' - checksum -t sha256 -f ms-python.python-2026.15.2026121401.vsix
+  - Use powershell function 'Get-Filehash' - Get-Filehash ms-python.python-2026.15.2026121501.vsix
+  - Use chocolatey utility 'checksum.exe' - checksum -t sha256 -f ms-python.python-2026.15.2026121501.vsix
 
   Type:     sha256
-  Checksum: B30476A50F07E5A818ACC6FE0C9D47BCBFB5F94C1B2D7F15E7C73327DDA8F44F
+  Checksum: 37F9C2109E71ADAB65115AAC180F75F97A79EE729DC4BB707331A0E2707BB8F2
 
   File LICENSE.txt is obtained from https://marketplace.visualstudio.com/items/ms-python.python/license

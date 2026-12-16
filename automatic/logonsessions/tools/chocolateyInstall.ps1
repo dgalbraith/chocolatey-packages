@@ -9,7 +9,7 @@ $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   url           = 'https://download.sysinternals.com/files/logonSessions.zip'
-  checksum      = 'a16fd0d6b7c7a094d92a6948af4490cb16ed11a473fd4133afc631ce17f9eaa8'
+  checksum      = '79966f41e7045c2697ccf9666bbc701722e448b3aba3049843738f790edc0847'
   checksumType  = 'sha256'
 }
 
