@@ -2,13 +2,13 @@
 
 $toolsDir  = Split-Path -parent $MyInvocation.MyCommand.Definition
 
-$archive = Join-Path $toolsDir 'JetBrains.dotCover.CommandLineTools.2026.3.1.tar.gz'
+$archive = Join-Path $toolsDir 'JetBrains.dotCover.CommandLineTools.2026.3.2.tar.gz'
 
 $unzipArgs = @{
   PackageName  = $env:ChocolateyPackageName
   FileFullPath = $archive
   Destination  = $toolsDir
-  Checksum     = '202A4AD7121C5A0E02171255CC05A5502117BFAE1DF00D9768313FA64213D383'
+  Checksum     = '37AA298C59C75D853ED188138B610C0523C1E6C1AAF22DCAAF1039DB5E539E19'
   ChecksumType = 'sha256'
 }
 

@@ -8,21 +8,21 @@ be verified by:
 
 1. Go to the binary distribution page
 
-  https://github.com/dbgate/dbgate/releases/tag/v7.3.7
+  https://github.com/dbgate/dbgate/releases/tag/v7.4.0
 
-and download the archive dbgate-7.3.7-win_x64.zip using the links in the relevant
+and download the archive dbgate-7.4.0-win_x64.zip using the links in the relevant
 asset section of the page.
 
 Alternatively the build can be downloaded directly from
 
-  https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win_x64.zip
+  https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-win_x64.zip
 
 2. The archive can be validated by comparing checksums
-  - Use powershell function 'Get-Filehash' - Get-Filehash -Algorithm sha256 dbgate-7.3.7-win_x64.zip
-  - Use chocolatey utility 'checksum.exe'  - checksum -t sha256 -f dbgate-7.3.7-win_x64.zip
+  - Use powershell function 'Get-Filehash' - Get-Filehash -Algorithm sha256 dbgate-7.4.0-win_x64.zip
+  - Use chocolatey utility 'checksum.exe'  - checksum -t sha256 -f dbgate-7.4.0-win_x64.zip
 
-  File:     dbgate-7.3.7-win_x64.zip
+  File:     dbgate-7.4.0-win_x64.zip
   Type:     sha256
-  Checksum: 0CE71A84B2B8FCF9E48F0F4885CDF402886D9D9EFD0644CFB4B04373A848EAD1
+  Checksum: 220E724221795EB686AD7469CDACEFF64B9DD5D7DAC71F6B1F550B50DCA5223A
 
 Contents of file LICENSE.txt is obtained from https://github.com/dbgate/dbgate/blob/master/LICENSE
