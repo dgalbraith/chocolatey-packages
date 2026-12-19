@@ -10,18 +10,18 @@ and can be verified by:
 
   https://marketplace.visualstudio.com/items?itemName=redhat.java
 
-and download the extension redhat.java-1.60.2026121708.vsix using the Download Extension link
+and download the extension redhat.java-1.60.2026121808.vsix using the Download Extension link
 in the Resources section of the sidebar.
 
 Alternatively the package can be downloaded directly from
 
-  https://marketplace.visualstudio.com/_apis/public/gallery/publishers/redhat/vsextensions/java/1.60.2026121708/vspackage
+  https://marketplace.visualstudio.com/_apis/public/gallery/publishers/redhat/vsextensions/java/1.60.2026121808/vspackage
 
 2. The package can be validated by comparing checksums
-  - Use powershell function 'Get-Filehash' - Get-Filehash redhat.java-1.60.2026121708.vsix
-  - Use chocolatey utility 'checksum.exe' - checksum -t sha256 -f redhat.java-1.60.2026121708.vsix
+  - Use powershell function 'Get-Filehash' - Get-Filehash redhat.java-1.60.2026121808.vsix
+  - Use chocolatey utility 'checksum.exe' - checksum -t sha256 -f redhat.java-1.60.2026121808.vsix
 
   Type:     sha256
-  Checksum: A696901A2A6482A5C21FB820723030FFDD6D9615DB4C1D455A1B2ACDDCA24209
+  Checksum: 46B38FF15F2779964AE96D1455046352B9760751DBDEB3B080E818C19AC09BE1
 
   File LICENSE.txt is obtained from https://marketplace.visualstudio.com/items/redhat.java/license
