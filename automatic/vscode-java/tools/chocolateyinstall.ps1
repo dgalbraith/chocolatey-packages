@@ -2,4 +2,4 @@
 
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-Install-VsCodeExtension -extensionId "$toolsDir\redhat.java-1.60.2026122208.vsix"
+Install-VsCodeExtension -extensionId "$toolsDir\redhat.java-1.60.2026122308.vsix"
